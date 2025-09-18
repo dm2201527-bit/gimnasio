@@ -1,0 +1,16 @@
+  {
+  "name": "Strong Fitnnes",
+  "short_name": "FitLife",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "theme_color": "white",
+  "orientation": "natural",
+  "icons": [
+    {
+      "src": "img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

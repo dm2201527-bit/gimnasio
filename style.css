@@ -1,0 +1,280 @@
+/* ===== FONDO GENERAL ===== */
+body {
+    background: url('img/fondo.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.6); /* semi-transparente */
+    backdrop-filter: blur(10px);          /* efecto vidrio */
+}
+
+/* ===== SECCIONES ===== */
+section {
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.4);   /* semi-transparente */
+    backdrop-filter: blur(10px);      /* difumina fondo detrás */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== INICIO ===== */
+#inicio {
+    position: relative;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+/* Carrusel */
+#carouselGym {
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Ajustar imágenes del carrusel */
+#carouselGym .carousel-item img {
+  width: 100%;
+  height: 60vh;            /* altura flexible según pantalla */
+  min-height: 250px;       /* asegura visibilidad en móvil */
+  object-fit: cover;       /* recorta la imagen en vez de deformarla */
+  border-radius: 15px;
+}
+
+/* Centrar flechas dentro del carrusel */
+.carousel-control-prev,
+.carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+  bottom: auto;
+}
+
+.header-title {
+  text-align: center;
+  margin-bottom: 10px; /* espacio antes del carrusel */
+}
+
+.header-title h1 {
+  font-family: Impact, Arial Black, sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3.5rem); 
+  font-weight: bold;
+  color: #000; /* negro */
+  background: linear-gradient(to right, #a0820a, #000); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+/* Animación fadeInDown */
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Título beneficios */
+#inicio .beneficios-title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin: 40px 0 20px 0;
+}
+
+/* Bloques de beneficios */
+#inicio .beneficios {
+    margin-top: 20px;
+}
+.beneficios-title {
+  margin-top: 1.5rem; /* espacio más controlado */
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+#inicio .beneficios .col-md-3 i {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #ffdd59;
+}
+
+#inicio .beneficios .col-md-3 p {
+    font-weight: bold;
+    margin-top: 5px;
+    font-size: 1.1rem;
+}
+
+/* Botón de membresías */
+#inicio .btn-lg {
+    margin-top: 30px;
+}
+
+/* ===== CARDS MEMBRESÍAS ===== */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    border: none;
+}
+
+/* ===== FORMULARIOS ===== */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    color: #fff;
+}
+.img-circle {
+  width: 200px;         /* ajusta según tu diseño */
+  height: 200px;
+  object-fit: cover;    /* evita que se deforme */
+  border-radius: 50%;
+  border: 4px solid #f1c40f; /* borde mostaza para resaltar */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* sombra para destacar */
+  transition: transform 0.3s ease;
+}
+.service-card {
+  background: #061d06;
+  border-radius: 15px;
+  padding: 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.service-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 4px solid #f1c40f; /* borde mostaza */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+/* Colores personalizados para los iconos sociales */
+.social-icon i {
+    transition: color 0.3s; /* efecto suave al pasar el mouse */
+}
+
+/* Color inicial */
+.facebook i { color: #3b5998; } /* azul Facebook */
+.whatsapp i { color: #25D366; } /* verde WhatsApp */
+.instagram i { color: #E4405F; } /* rosa/rojo Instagram */
+
+/* Cambiar color al pasar el mouse */
+.social-icon:hover i {
+    color: #ff9800; /* naranja al hacer hover, ejemplo */
+}
+.service-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%; /* si quieres círculo */
+}
+
+
+.service-card:hover .service-img {
+  transform: scale(1.1);
+}
+
+.img-circle:hover {
+  transform: scale(1.05); /* efecto zoom al pasar el mouse */
+}
+
+
+form .form-control {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: none;
+}
+
+form .form-control::placeholder {
+    color: #ddd;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #fc4f4f;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #fa2234;
+}
+
+.btn-success {
+    background-color: #168f6e;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #065f49;
+}
+
+/* TABLA HORARIOS MEJORADA */
+.table {
+  background: rgba(255, 255, 255, 0.05); /* fondo más claro para contraste */
+  backdrop-filter: blur(12px);
+  color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Encabezado */
+.table thead th {
+  background-color: rgba(0, 0, 0, 0.4);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 12px;
+}
+.table td {
+  text-shadow: 1px 1px 2px black;
+}
+
+/* Celdas del cuerpo */
+.table tbody td {
+  border-top: 1px solid rgba(7, 7, 7, 0.2);
+  padding: 10px;
+  vertical-align: middle;
+}
+
+/* Hover en filas */
+.table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: background 0.3s ease;
+}
+
+/* Alternancia de filas */
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #inicio .beneficios .col-md-3 {
+        margin-bottom: 20px;
+    }
+}
